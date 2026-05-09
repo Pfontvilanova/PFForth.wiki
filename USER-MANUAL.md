@@ -1418,8 +1418,8 @@ Prints n in a field of width characters (right-aligned).
 42 6 .r   →     42
 ```
 
-**`.dec`** `( n -- )`  
-Always prints in base decimal, regardless of the current base.
+**`.dec`** `( n -- )`\ show the number of decimals you choose in stack.  
+3.2340 2 .dec . --> 3.23 
 
 **`char X`** `( -- code )`  
 Pushes the ASCII code of the first character of the next token.
@@ -1485,6 +1485,8 @@ Copies a Python string to pfforth's memory space.
 
 **`mem>s`** `( addr len -- string )`  
 Reads bytes from memory space and returns them as a Python string.
+
+s" hello" s>mem ---> put on stack add and len.
 
 ---
 
