@@ -1,6 +1,6 @@
 # pfforth Manual
 
-> **Version:** 2.0  
+> **Version:** 3.0  
 > **Platform:** iPad (a-Shell, Jupyter notebook), iPhone, Mac, PC, any system with Python 3.9+, (Unihiker, ESP32-S3, MilkV, RP Pico) — at least 1 MB of memory.  
 > Some platforms require the MicroPython version.
 
